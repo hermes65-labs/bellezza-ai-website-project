@@ -47,6 +47,6 @@ Die Website ist nach Bestätigung von Stefan Flotzinger **produktiv und in Betri
 
 Das Projekt verdeutlicht, wie entscheidend klare Anforderungen, spezialisierte Zuständigkeiten und überprüfbare Abnahmen bei KI-gestützter Arbeit sind. Besonders wichtig waren vollständige Migrationsinventare, konsistentes Mapping und die Trennung von API-Erfolg und tatsächlich geprüfter Darstellung.
 
-## Portfolio ohne Quellcode
+## Projektdokumentation
 
-Dieses Repository ist eine Projektdokumentation für Bewerbungen, insbesondere im Kontext Synera. Es umfasst diese README und ein Infrastrukturdiagramm, aber absichtlich **keinen Quellcode, keine Kundendaten, keine Betriebszugänge und keine internen Projektunterlagen**.
+Dieses Repository dient ausschließlich der Projektdokumentation.
