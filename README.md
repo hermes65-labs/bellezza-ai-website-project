@@ -1,52 +1,54 @@
-# Bellezza – KI-gestützte WordPress-Entwicklung und Deployment
+**English** | [Deutsch](README.de.md)
 
-**Projektstatus:** KI-gestützte Websiteumsetzung und technische Bereitstellung Oktober–November 2026; aktueller Produktivbetrieb vom Auftraggeber bestätigt (Stand: 17. Dezember 2026).
+# Bellezza – AI-assisted WordPress development and deployment
+
+**Project status:** AI-assisted website implementation and technical deployment in October–November 2026; current production operation confirmed by the client (as of 17 December 2026).
 
 **Website:** [bellezzakosmetik-in.de](https://bellezzakosmetik-in.de/)
 
-## Projektüberblick
+## Project overview
 
-Bellezza ist ein Praxisprojekt zur Umsetzung einer WordPress-Website mit KI-Agenten. Im Mittelpunkt standen die strukturierte Entwicklung von Inhalten, Bildmaterial, Gestaltung und Funktionen sowie die nachvollziehbare Übertragung einer lokalen Entwicklungsinstallation auf ein externes Zielsystem. Dieses Portfolio dokumentiert den Arbeitsablauf, die eingesetzten Technologien und die fachliche Steuerung – nicht die Entwicklung einer selbst programmierten Webanwendung.
+Bellezza is a practical project implementing a WordPress website with AI agents. The focus was on the structured development of content, imagery, design and functionality, as well as the traceable migration of a local development installation to an external target system. This portfolio documents the workflow, technologies used and project direction – not the development of a web application I programmed myself.
 
-## Meine Rolle und die Zusammenarbeit mit KI
+## My role and working with AI
 
-Ich formulierte Anforderungen und Ziele, bewertete die Ergebnisse und erteilte die erforderlichen Freigaben. Die eigenständige operative Durchführung erfolgte durch einen koordinierenden KI-Agenten und spezialisierte Agenten für Softwareentwicklung, WordPress, Gestaltung, Marketing und IT.
+I defined requirements and objectives, evaluated the results and provided the necessary approvals. A coordinating AI agent and specialist agents for software development, WordPress, design, marketing and IT independently carried out the operational work.
 
-Mein persönlicher Beitrag lag damit in der Aufgabenstellung, der Bewertung von Gestaltung und Funktion, der Priorisierung von Anpassungen und der Entscheidung über weitere Arbeitsschritte. Technische Umsetzung und Prüfungen durch die Agenten werden hier transparent als solche ausgewiesen. Ich beanspruche weder die eigenhändige Programmierung des eingesetzten Codes noch die alleinige technische Ausführung.
+My personal contribution therefore consisted of defining tasks, evaluating design and functionality, prioritising adjustments and deciding on subsequent steps. Technical implementation and checks performed by the agents are transparently identified as such here. I claim neither to have personally written the code used nor to have carried out all technical work myself.
 
-## Ablauf und technischer Umfang
+## Workflow and technical scope
 
-Die WordPress-Entwicklungsinstanz lief auf einem **ODROID C4 im lokalen Netzwerk**. Die Übertragung auf die externe **STRATO-WordPress-Installation** erfolgte über eine autorisierte **HTTPS-REST-API**.
+The WordPress development instance ran on an **ODROID C4 on the local network**. Migration to the external **STRATO WordPress installation** used an authorised **HTTPS-REST-API**.
 
-Der dokumentierte Migrationsumfang umfasste:
+The documented migration scope included:
 
-- Seiten und Beiträge einschließlich Gutenberg-Inhalten, Medien und Alt-Texten;
-- Navigation, Header und Footer, Templates und Template-Parts;
-- selbstgehostete Schriften sowie relevante Website- und Theme-Konfiguration;
-- die Anpassung interner URLs und referenzierter WordPress-IDs an das Zielsystem.
+- pages and posts, including Gutenberg content, media and alt text;
+- navigation, headers and footers, templates and template parts;
+- self-hosted fonts and relevant website and theme configuration;
+- adapting internal URLs and referenced WordPress IDs to the target system.
 
-Eine wichtige Aufgabe war das **URL- und ID-Mapping**: Plausible Links allein reichen nicht aus, wenn Navigationseinträge oder Inhaltsblöcke weiterhin auf IDs der Entwicklungsinstallation verweisen. Die übertragenen Ressourcen wurden deshalb nach dem Schreiben erneut ausgelesen und mit dem vorgesehenen Zielzustand verglichen.
+An important task was **URL and ID mapping**: plausible links alone are insufficient if navigation entries or content blocks still reference IDs from the development installation. The transferred resources were therefore read back after writing and compared with the intended target state.
 
-Für individuelle Meta-Descriptions wurde wegen einer dokumentierten Plugin-Inkompatibilität ein **serverseitiges PHP-Snippet** eingesetzt. Dabei musste auch die in WordPress gesondert behandelte Beitragsübersicht berücksichtigt werden. Diese Umsetzung stammt aus der agentengestützten technischen Arbeit; das Repository enthält das Snippet nicht.
+A **server-side PHP snippet** was used for individual meta descriptions because of a documented plugin incompatibility. This also required accounting for the posts index, which WordPress handles separately. This implementation was part of the agent-assisted technical work; the repository does not contain the snippet.
 
-## Infrastruktur und Kommunikationswege
+## Infrastructure and communication paths
 
-![Bellezza – Infrastruktur und agentengestützter Entwicklungs- und Deploymentprozess](assets/bellezza-infrastruktur.png)
+![Bellezza – infrastructure and agent-assisted development and deployment process](assets/bellezza-infrastructure.en.png)
 
-Bellezza – KI-gestützter Entwicklungs- und Deploymentprozess. Entwicklungszeit Oktober–November 2026; Website produktiv in Betrieb gemäß Bestätigung des Auftraggebers.
+Bellezza – AI-assisted development and deployment process. Development period: October–November 2026; website live in production as confirmed by the client.
 
-## Qualitätssicherung und Ergebnis
+## Quality assurance and outcome
 
-Vor größeren Übertragungen wurden Sicherungen und Bestandsaufnahmen angelegt. Rückleseprüfungen kontrollierten Inhalte, Zuordnungen und Einstellungen. Ergänzend dokumentieren die Projektberichte HTTP-Prüfungen von Medien sowie Frontend-Kontrollen von Navigation, Bildern und Darstellung auf Desktop und Mobilgeräten, einschließlich horizontalen Überlaufs.
+Backups and inventories were created before major transfers. Read-back checks verified content, mappings and settings. The project reports also document HTTP checks of media and frontend checks of navigation, images and presentation on desktop and mobile devices, including horizontal overflow.
 
-Die Website ist nach Bestätigung des Auftraggebers **produktiv und in Betrieb**. Am **17. Dezember 2026 um 12:15 Uhr CET** war sie öffentlich mit **HTTP 200** erreichbar; die HTTP-zu-HTTPS-Weiterleitung sowie TLS-Zertifikatskette und Hostname wurden erfolgreich geprüft. Der historische Indexierungsausschluss während der Migration beschreibt nicht den aktuellen Betriebsstatus. Die Momentaufnahme ist keine Garantie für dauerhafte Verfügbarkeit, vollständige Funktion, Suchmaschinenindexierung oder rechtliche Konformität.
+The website is **live and operating in production**, as confirmed by the client. On **17 December 2026 at 12:15 CET**, it was publicly accessible with **HTTP 200**; the HTTP-to-HTTPS redirect, TLS certificate chain and hostname were successfully checked. The historical exclusion from indexing during migration does not describe the current operational status. This snapshot does not guarantee continuous availability, full functionality, search engine indexing or legal compliance.
 
-## Technologien und Learnings
+## Technologies and lessons learned
 
-**WordPress · Gutenberg · REST-API · HTTPS · PHP · selbstgehostete Webfonts · ODROID C4 · STRATO**
+**WordPress · Gutenberg · REST-API · HTTPS · PHP · self-hosted web fonts · ODROID C4 · STRATO**
 
-Das Projekt verdeutlicht, wie entscheidend klare Anforderungen, spezialisierte Zuständigkeiten und überprüfbare Abnahmen bei KI-gestützter Arbeit sind. Besonders wichtig waren vollständige Migrationsinventare, konsistentes Mapping und die Trennung von API-Erfolg und tatsächlich geprüfter Darstellung.
+The project illustrates how important clear requirements, specialised responsibilities and verifiable acceptance checks are in AI-assisted work. Complete migration inventories, consistent mapping and distinguishing API success from the presentation actually checked were particularly important.
 
-## Projektdokumentation
+## Project documentation
 
-Dieses Repository dient ausschließlich der Projektdokumentation.
+This repository serves exclusively as project documentation.
