@@ -1,6 +1,6 @@
 # Bellezza – KI-gestützte WordPress-Entwicklung und Deployment
 
-**Projektstatus:** KI-gestützte Websiteumsetzung und technische Bereitstellung Oktober–November 2026; aktueller Produktivbetrieb von Stefan Flotzinger bestätigt (Stand: 17. Dezember 2026).
+**Projektstatus:** KI-gestützte Websiteumsetzung und technische Bereitstellung Oktober–November 2026; aktueller Produktivbetrieb vom Auftraggeber bestätigt (Stand: 17. Dezember 2026).
 
 **Website:** [bellezzakosmetik-in.de](https://bellezzakosmetik-in.de/)
 
@@ -10,7 +10,7 @@ Bellezza ist ein Praxisprojekt zur Umsetzung einer WordPress-Website mit KI-Agen
 
 ## Meine Rolle und die Zusammenarbeit mit KI
 
-Ich, **Stefan Flotzinger**, formulierte Anforderungen und Ziele, bewertete die Ergebnisse und erteilte die erforderlichen Freigaben. Die eigenständige operative Durchführung erfolgte durch einen koordinierenden KI-Agenten und spezialisierte Agenten für Softwareentwicklung, WordPress, Gestaltung, Marketing und IT.
+Ich formulierte Anforderungen und Ziele, bewertete die Ergebnisse und erteilte die erforderlichen Freigaben. Die eigenständige operative Durchführung erfolgte durch einen koordinierenden KI-Agenten und spezialisierte Agenten für Softwareentwicklung, WordPress, Gestaltung, Marketing und IT.
 
 Mein persönlicher Beitrag lag damit in der Aufgabenstellung, der Bewertung von Gestaltung und Funktion, der Priorisierung von Anpassungen und der Entscheidung über weitere Arbeitsschritte. Technische Umsetzung und Prüfungen durch die Agenten werden hier transparent als solche ausgewiesen. Ich beanspruche weder die eigenhändige Programmierung des eingesetzten Codes noch die alleinige technische Ausführung.
 
@@ -33,13 +33,13 @@ Für individuelle Meta-Descriptions wurde wegen einer dokumentierten Plugin-Inko
 
 ![Bellezza – Infrastruktur und agentengestützter Entwicklungs- und Deploymentprozess](assets/bellezza-infrastruktur.png)
 
-Bellezza – KI-gestützter Entwicklungs- und Deploymentprozess. Entwicklungszeit Oktober–November 2026; Website produktiv in Betrieb gemäß Bestätigung von Stefan Flotzinger.
+Bellezza – KI-gestützter Entwicklungs- und Deploymentprozess. Entwicklungszeit Oktober–November 2026; Website produktiv in Betrieb gemäß Bestätigung des Auftraggebers.
 
 ## Qualitätssicherung und Ergebnis
 
 Vor größeren Übertragungen wurden Sicherungen und Bestandsaufnahmen angelegt. Rückleseprüfungen kontrollierten Inhalte, Zuordnungen und Einstellungen. Ergänzend dokumentieren die Projektberichte HTTP-Prüfungen von Medien sowie Frontend-Kontrollen von Navigation, Bildern und Darstellung auf Desktop und Mobilgeräten, einschließlich horizontalen Überlaufs.
 
-Die Website ist nach Bestätigung von Stefan Flotzinger **produktiv und in Betrieb**. Am **17. Dezember 2026 um 12:15 Uhr CET** war sie öffentlich mit **HTTP 200** erreichbar; die HTTP-zu-HTTPS-Weiterleitung sowie TLS-Zertifikatskette und Hostname wurden erfolgreich geprüft. Der historische Indexierungsausschluss während der Migration beschreibt nicht den aktuellen Betriebsstatus. Die Momentaufnahme ist keine Garantie für dauerhafte Verfügbarkeit, vollständige Funktion, Suchmaschinenindexierung oder rechtliche Konformität.
+Die Website ist nach Bestätigung des Auftraggebers **produktiv und in Betrieb**. Am **17. Dezember 2026 um 12:15 Uhr CET** war sie öffentlich mit **HTTP 200** erreichbar; die HTTP-zu-HTTPS-Weiterleitung sowie TLS-Zertifikatskette und Hostname wurden erfolgreich geprüft. Der historische Indexierungsausschluss während der Migration beschreibt nicht den aktuellen Betriebsstatus. Die Momentaufnahme ist keine Garantie für dauerhafte Verfügbarkeit, vollständige Funktion, Suchmaschinenindexierung oder rechtliche Konformität.
 
 ## Technologien und Learnings
 
